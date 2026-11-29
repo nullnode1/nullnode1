@@ -12,6 +12,7 @@ Projelerimin çoğu hobi amaçlı. Geliştirirken **yapay zekâdan da destek al�
 
 Yapay Zeka desteğini sadece keyfi projeler için kullanıyorum. Eğer kendimce ciddi bir şey yapacaksam Yapay Zeka'nın Z'sini kullanmam.
 
+
 <div align="center">
 
 ## İLGİ ALANLARIM
@@ -32,9 +33,8 @@ Bu dağıtımlardan en çok beğendiğim ve en uzun süreli kullandığım **Fed
 
 
 
----
-
 <div align="center">
+  
 <h2>KULLANDIKLARIM</h2>
 
 <img src="https://skillicons.dev/icons?i=godot,python,cs,git,github,vscodium&theme=dark" alt="Godot, Python, Lua, HTML, CSS, JavaScript, Kotlin, Git, GitHub ve VS Code simgeleri" />
