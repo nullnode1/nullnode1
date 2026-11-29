@@ -14,7 +14,7 @@ Yapay Zeka desteğini sadece keyfi projeler için kullanıyorum. Eğer kendimce 
 
 <div align="center">
 
-## İLGİ ALANIM
+## İLGİ ALANLARIM
 
 </div>
 
