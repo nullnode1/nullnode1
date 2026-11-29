@@ -16,13 +16,21 @@ Yapay Zeka desteğini sadece keyfi projeler için kullanıyorum. Eğer kendimce 
 
 ## İLGİ ALANIM
 
-| Alan | Neler yapıyorum? |
-| :---: | :---: |
-| **Oyun geliştirme** | Godot 4 ile prototipler, mekanik denemeleri ve küçük oyun fikirleri |
-| **Küçük CLI Tool'ları** | Python'la küçük yardımcı araçlar ve denemeler |
-| **Tam Öğrenme** | Kendimce belirlediğim birkaç dil üzerinde uğraşıyorum.|
-
 </div>
+
+Genelde Oyun mekanikleri yazmaya meraklı biriyim. Aynı zamanda oyun modlamaya kurcalamaya vb. merakım var. Şu sıralar **GDScript** kullanmıyorum, onun yerine yeni diller öğrenmeye çalışıyorum.
+
+Küçük **Auth** sistemleri ve veri tabanı sorgu clientleri yapmaya ilgim var. Kendimi bu konuda geliştirmeye çalışıyorum. Ama öncelikle zaten bildiğim dilleride sağlamlaştırmaya çalışıyorum. 
+
+İşletim sistemlerine ilgim var. 2 Yıllık **Linux** deneyimim var. Bu 2 yıl içerisinde **Fedora**, **Void Linux**, **CachyOS**, **Arch Linux** ve **Garuda Linux** kullanmıştım.
+
+Bu dağıtımlardan en çok beğendiğim ve en uzun süreli kullandığım **Fedora** olmuştu. 
+
+Şuanda da **Linux** kullanmak beni biraz baydığı için daha değişik işletim sistemlerine yöneleyim dedim.
+
+Şuanda cihazımda **FreeBSD 15.1** kurulu. Ancak **Linux'tan** bir fark hissedemedim. Aynı zamanda gerçekten güzel bir işletim sistemi. Hala kullanmaya ve öğrenmeye devam ediyorum.
+
+
 
 ---
 
