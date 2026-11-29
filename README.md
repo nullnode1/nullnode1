@@ -37,7 +37,7 @@ Bu dağıtımlardan en çok beğendiğim ve en uzun süreli kullandığım **Fed
   
 <h2>KULLANDIKLARIM</h2>
 
-<img src="https://skillicons.dev/icons?i=godot,python,cs,git,github,vscodium&theme=dark" alt="Godot, Python, Lua, HTML, CSS, JavaScript, Kotlin, Git, GitHub ve VS Code simgeleri" />
+<img src="https://skillicons.dev/icons?i=godot,cs,python,windows,linux,git,github,visualstudio,vscode&theme=dark" alt="Simgeler" />
 </div>
 
 ---
