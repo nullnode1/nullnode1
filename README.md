@@ -4,13 +4,18 @@
 
 </div>
 
-Merhaba, ben **Görkem Çalışkan**! Yazılım geliştirmeyi merak ederek öğrenen, aklına gelen fikirleri küçük projelere dönüştürmeyi seven biriyim. Özellikle **oyun geliştirme** ve **web geliştirme** ile ilgileniyorum.
+Merhaba, ben **Görkem Çalışkan**! Aklına gelen fikirleri küçük projelere dönüştürmeyi seven biriyim. Özellikle **oyun geliştirme** ile ilgileniyorum.
 
-**Godot 4 ve GDScript** ile deneyimim var. Şu sıralar **Python** öğreniyorum; **Lua** hakkında da temel bilgilere sahibim. Farklı dilleri ve teknolojileri keşfederek kendimi geliştirmeye çalışıyorum.
+**Godot 4 ve GDScript** ile deneyimim var. Şu sıralar **Python** öğreniyorum. Farklı dilleri ve teknolojileri öğrenmeye çalışarak kendimi geliştirmeye çalışıyorum.
 
-Projelerimin çoğu hobi amaçlı. Geliştirirken **yapay zekadan da destek alıyorum**, ama şurada bir fark var. Öncelikle iki tür kullanım var, ilki **VibeVoding** ikincisi ise **Yapay Zeka destekli**. Benim yaptığım şey genelde Yapay Zeka destekli. Çünkü bir şeyi nasıl yapacağımı öğrenmek için Yapay Zeka'dan destek alırım. VibeCoding'i ise gerçekten bilmediğim bir konuyla ilgili bir şey yapmam gerektiğinde kullanırım. Hedefim kullandığım kodu daha iyi anlamak ve zamanla daha çok şeyi kendi başıma yapabilmek.
+Projelerimin çoğu hobi amaçlı. Geliştirirken **yapay zekadan da destek alıyorum**, ama şurada bir fark var. Öncelikle iki tür kullanım var, ilki **VibeVoding** ikincisi ise **Yapay Zeka destekli**. Benim yaptığım şey genelde Yapay Zeka destekli. Çünkü bir şeyi nasıl yapacağımı öğrenmek için Yapay Zeka'dan destek alırım. Soru sorarım, öğrenmeye çalışırım. VibeCoding'i ise gerçekten bilmediğim bir konuyla ilgili bir şey yapmam gerektiğinde kullanırım. VibeCoding yaptığım projelerde klavyeye dokunup tek satır kod yazmam. 
 
-VibeCoding'i sadece keyfi projeler için kullanıyorum. Eğer kendimce ciddi bir şey yapacaksam Yapay Zeka'nın Z'sini kullanmam.
+VibeCoding kullandığım projeleri kesinlikle "VibeCoding" olarak etiketlerim. Yalan söylemem, dürüst olurum. 
+
+VibeCoding'i sadece keyfi projeler için kullanıyorum. Eğer kendimce öğrenmem gereken ve benim için önemli olan ciddi bir şey yapacaksam kesinlikle VibeCoding kullanmam. Onun yerine Yapay Zeka destekli kodlama yaparım.
+
+
+Hedefim kullandığım kodu daha iyi anlamak ve zamanla daha çok şeyi kendi başıma yapabilmek.
 
 
 <div align="center">
