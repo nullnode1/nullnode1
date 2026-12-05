@@ -8,9 +8,9 @@ Merhaba, ben **Görkem Çalışkan**! Yazılım geliştirmeyi merak ederek öğr
 
 **Godot 4 ve GDScript** ile deneyimim var. Şu sıralar **Python** öğreniyorum; **Lua** hakkında da temel bilgilere sahibim. Farklı dilleri ve teknolojileri keşfederek kendimi geliştirmeye çalışıyorum.
 
-Projelerimin çoğu hobi amaçlı. Geliştirirken **yapay zekâdan da destek alıyorum**, ama asıl hedefim kullandığım kodu daha iyi anlamak ve zamanla daha çok şeyi kendi başıma yapabilmek.
+Projelerimin çoğu hobi amaçlı. Geliştirirken **yapay zekadan da destek alıyorum**, ama şurada bir fark var. Öncelikle iki tür kullanım var, ilki **VibeVoding** ikincisi ise **Yapay Zeka destekli**. Benim yaptığım şey genelde Yapay Zeka destekli. Çünkü bir şeyi nasıl yapacağımı öğrenmek için Yapay Zeka'dan destek alırım. VibeCoding'i ise gerçekten bilmediğim bir konuyla ilgili bir şey yapmam gerektiğinde kullanırım. Hedefim kullandığım kodu daha iyi anlamak ve zamanla daha çok şeyi kendi başıma yapabilmek.
 
-Yapay Zeka desteğini sadece keyfi projeler için kullanıyorum. Eğer kendimce ciddi bir şey yapacaksam Yapay Zeka'nın Z'sini kullanmam.
+VibeCoding'i sadece keyfi projeler için kullanıyorum. Eğer kendimce ciddi bir şey yapacaksam Yapay Zeka'nın Z'sini kullanmam.
 
 
 <div align="center">
