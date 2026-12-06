@@ -34,8 +34,7 @@ Bu dağıtımlardan en çok beğendiğim ve en uzun süreli kullandığım **Fed
 
 Şuanda da **Linux** kullanmak beni biraz baydığı için daha değişik işletim sistemlerine yöneleyim dedim.
 
-Şuanda cihazımda **FreeBSD 15.1** kurulu. Ancak **Linux'tan** bir fark hissedemedim. Aynı zamanda gerçekten güzel bir işletim sistemi. Hala kullanmaya ve öğrenmeye devam ediyorum.
-
+Az bir şey **FreeBSD 15.1** kullanmışlığım var. Az çok kullanmıştım masaüstü olarak. Deneyimim var ve gerçekten sevdiğim bir sistem.
 
 
 <div align="center">
